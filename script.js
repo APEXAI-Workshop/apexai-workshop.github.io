@@ -169,6 +169,8 @@ function renderPage() {
   document.getElementById("organizers-list").innerHTML =
     websiteData.organizers.map(createOrganizerCard).join("");
 
+  document.getElementById("submission-banner-email").href = `mailto:${websiteData.email}`;
+
   const emailButton = document.getElementById("contact-email");
   if (emailButton) {
     emailButton.textContent = "Email us";
