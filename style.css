@@ -220,11 +220,6 @@ a {
   margin-block: 0;
 }
 
-.submission-banner a {
-  color: var(--red-700);
-  text-decoration: underline;
-}
-
 .section {
   padding: 50px 0;
   border-bottom: 1px solid var(--line);
@@ -260,24 +255,6 @@ p { margin: 0 0 15px; }
 #submission-guidelines-text li {
   text-align: justify;
   hyphens: auto;
-}
-
-.cfp-heading-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  max-width: 1000px;
-  margin-bottom: 22px;
-}
-
-.cfp-heading-row h2 {
-  margin: 0;
-}
-
-.cfp-inline-button {
-  vertical-align: middle;
-  white-space: nowrap;
 }
 
 .button {
@@ -675,7 +652,6 @@ footer {
     border-left: 0;
   }
 
-  .cfp-heading-row,
   .contact-box {
     align-items: flex-start;
     flex-direction: column;

@@ -149,9 +149,6 @@ function renderPage() {
   document.getElementById("submission-guidelines-text").innerHTML =
     websiteData.submissionNote;
 
-  const submissionButton = document.getElementById("submission-button");
-  if (submissionButton) submissionButton.href = websiteData.submissionLink;
-
   document.getElementById("program-list").innerHTML = websiteData.program.length
     ? websiteData.program.map(item => `
         <article class="program-card">
@@ -168,8 +165,6 @@ function renderPage() {
 
   document.getElementById("organizers-list").innerHTML =
     websiteData.organizers.map(createOrganizerCard).join("");
-
-  document.getElementById("submission-banner-email").href = `mailto:${websiteData.email}`;
 
   const emailButton = document.getElementById("contact-email");
   if (emailButton) {

@@ -16,9 +16,9 @@ const websiteData = {
 
   menu: [
     { text: "About", link: "#about" },
-    { text: "Call for Participation", link: "#cfp" },
+    { text: "Participation", link: "#cfp" },
     { text: "Topics", link: "#topics" },
-    { text: "Dates & Abstract", link: "#dates" },
+    { text: "Important Dates", link: "#dates" },
     { text: "Abstract Guidelines", link: "#submission-guidelines" },
     { text: "Schedule", link: "#program" },
     { text: "Speakers", link: "#speakers" },
@@ -27,13 +27,6 @@ const websiteData = {
   ],
 
   countdowns: [
-    {
-      title: "Abstract Submission Deadline",
-      targetDate: "2026-12-03T23:59:59-12:00",
-      accent: "green",
-      extended: true,
-      previousDateLabel: "November 15, 2026 (AoE)"
-    },
     {
       title: "Countdown to the Workshop",
       targetDate: "2027-01-19T10:00:00+00:00",
@@ -48,22 +41,20 @@ const websiteData = {
 
   cfpParagraphs: [
     "APEX-AI is a curated technical workshop with <strong>invited talks from academia and industry</strong>, complemented by a small number of contributed presentations selected from an open call for one-page abstracts.",
-    "We invite <strong>one-page abstract submissions</strong> describing new research, work in progress, preliminary results, experience reports, emerging challenges, or technical perspectives related to approximate and efficient AI systems. Abstracts are submitted for presentation only and are non-archival. <strong>No submission is required to attend</strong>; participants should register for HiPEAC 2027."
+    "<strong>One-page abstract submissions</strong> covered new research, work in progress, preliminary results, experience reports, emerging challenges, or technical perspectives related to approximate and efficient AI systems. Abstracts are considered for presentation only and are non-archival. <strong>No submission is required to attend</strong>; participants should register for HiPEAC 2027."
   ],
 
   submissionNote: `
     <ul class="submission-list">
-      <li><strong>Format:</strong> submit a one-page abstract in English as a PDF with the proposed presentation title, presenter name(s), affiliation(s), and contact email.</li>
-      <li><strong>Content:</strong> briefly describe the proposed presentation, key technical message, relevance to APEX-AI, and expected discussion value.</li>
-      <li><strong>Scope:</strong> abstracts may cover new work, work in progress, preliminary results, experience reports, or previously published/presented work.</li>
+      <li><strong>Format:</strong> submissions were one-page PDFs in English with the proposed presentation title, presenter name(s), affiliation(s), and contact email.</li>
+      <li><strong>Content:</strong> abstracts described the proposed presentation, key technical message, relevance to APEX-AI, and expected discussion value.</li>
+      <li><strong>Scope:</strong> abstracts could cover new work, work in progress, preliminary results, experience reports, or previously published/presented work.</li>
       <li><strong>Publication:</strong> no formal proceedings are planned; abstract submissions are non-archival.</li>
       <li><strong>Presentation:</strong> selected contributors will give a 15-20 minute technical presentation followed by discussion.</li>
       <li><strong>Selection:</strong> abstracts will be selected based on relevance to the workshop, technical interest, expected discussion value, and overall program balance.</li>
       <li><strong>Attendance:</strong> at least one presenter must register for HiPEAC 2027 and attend the workshop.</li>
     </ul>
   `,
-
-  submissionLink: "https://easychair.org/conferences/?conf=apexai27",
 
   topics: [
     "<strong>Low-Precision &amp; Approximate AI</strong> — FP8/FP4/INT4, adaptive precision, approximate arithmetic",
@@ -75,12 +66,15 @@ const websiteData = {
 
   dates: [
     {
-      label: "Abstract submission deadline",
-      value: "December 3, 2026 (AoE)",
-      previousValue: "November 15, 2026 (AoE)",
+      label: "Abstract submissions closed",
+      value: "December 3, 2026 (AoE)"
+    },
+    {
+      label: "Selection notification",
+      value: "December 14, 2026",
+      previousValue: "December 8, 2026",
       extended: true
     },
-    { label: "Selection notification", value: "December 8, 2026" },
     { label: "Final workshop schedule", value: "December 15, 2026" },
     { label: "HiPEAC early registration", value: "December 25, 2026" },
     { label: "Workshop date", value: "January 19, 2027" }
