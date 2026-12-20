@@ -71,7 +71,7 @@ const websiteData = {
     },
     {
       label: "Selection notification",
-      value: "December 18, 2026 (AoE)",
+      value: "December 21, 2026 (AoE)",
       previousValue: "December 8, 2026",
       extended: true
     },
