@@ -71,11 +71,11 @@ const websiteData = {
     },
     {
       label: "Selection notification",
-      value: "December 14, 2026",
+      value: "December 18, 2026 (AoE)",
       previousValue: "December 8, 2026",
       extended: true
     },
-    { label: "Final workshop schedule", value: "December 15, 2026" },
+    { label: "Final workshop schedule", value: "December 23, 2026" },
     { label: "HiPEAC early registration", value: "December 25, 2026" },
     { label: "Workshop date", value: "January 19, 2027" }
   ],
