@@ -166,6 +166,9 @@ function renderPage() {
   document.getElementById("organizers-list").innerHTML =
     websiteData.organizers.map(createOrganizerCard).join("");
 
+  document.getElementById("program-committee-list").innerHTML =
+    websiteData.programCommittee.map(createPersonCard).join("");
+
   const emailButton = document.getElementById("contact-email");
   if (emailButton) {
     emailButton.textContent = "Email us";

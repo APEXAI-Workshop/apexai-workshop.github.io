@@ -18,11 +18,12 @@ const websiteData = {
     { text: "About", link: "#about" },
     { text: "Participation", link: "#cfp" },
     { text: "Topics", link: "#topics" },
-    { text: "Important Dates", link: "#dates" },
-    { text: "Abstract Guidelines", link: "#submission-guidelines" },
+    { text: "Dates", link: "#dates" },
+    { text: "Guidelines", link: "#submission-guidelines" },
     { text: "Schedule", link: "#program" },
     { text: "Speakers", link: "#speakers" },
     { text: "Organizers", link: "#organizers" },
+    { text: "PC Members", link: "#program-committee" },
     { text: "Contact", link: "#contact" }
   ],
 
@@ -83,6 +84,25 @@ const websiteData = {
   program: [],
   speakers: [],
 
+  programCommittee: [
+    { name: "Shady Agwa", initials: "SA", affiliation: "University of Manchester" },
+    { name: "Muhammad Awais", initials: "MA", affiliation: "Paderborn University" },
+    { name: "Hadjer Benmeziane", initials: "HB", affiliation: "IBM" },
+    { name: "Philippe Bich", initials: "PB", affiliation: "Huawei Technologies" },
+    { name: "Shounak Chakraborty", initials: "SC", affiliation: "Durham University" },
+    { name: "Biagio Cosenza", initials: "BC", affiliation: "University of Salerno" },
+    { name: "Zahra Ebrahimi", initials: "ZE", affiliation: "Ruhr University Bochum" },
+    { name: "Ahmed Eleliemy", initials: "AE", affiliation: "Hewlett Packard Enterprise" },
+    { name: "Chao Fang", initials: "CF", affiliation: "KU Leuven" },
+    { name: "Vasilios Kelefouras", initials: "VK", affiliation: "University of Plymouth" },
+    { name: "Alberto Marchisio", initials: "AM", affiliation: "University of Southern Denmark" },
+    { name: "Daniele Passaretti", initials: "DP", affiliation: "Otto von Guericke University Magdeburg" },
+    { name: "Nilesh Shah", initials: "NS", affiliation: "Indian Institute of Technology Hyderabad" },
+    { name: "Arne Symons", initials: "AS", affiliation: "KU Leuven" },
+    { name: "Salim Ullah", initials: "SU", affiliation: "Ruhr University Bochum" },
+    { name: "Tingyao Wu", initials: "TW", affiliation: "Huawei Technologies" }
+  ],
+
   organizers: [
     {
       initials: "HC",
@@ -98,7 +118,7 @@ const websiteData = {
       name: "Stefano Corda",
       affiliation: "Huawei Europe",
       email: "",
-      bio: "Stefano Corda is a researcher at Huawei Europe working on high-performance and energy-efficient computing, with interests in heterogeneous AI infrastructure, accelerator integration, reduced-precision computation, and hardware–software co-design. He received his PhD in Electrical Engineering from Eindhoven University of Technology in 2022, where his research focused on characterization and acceleration of HPC workloads, including reduced-precision and FPGA-based acceleration. His current work focuses on efficient AI systems and emerging heterogeneous computing architectures."
+      bio: "Stefano Corda is a Senior Researcher at Huawei Europe working on high-performance and energy-efficient computing, with interests in heterogeneous AI infrastructure, accelerator integration, reduced-precision computation, and hardware–software co-design. He received his PhD in Electrical Engineering from Eindhoven University of Technology in 2022, where his research focused on characterization and acceleration of HPC workloads, including reduced-precision and FPGA-based acceleration. His current work focuses on efficient AI systems and emerging heterogeneous computing architectures."
     },
     {
       initials: "DS",

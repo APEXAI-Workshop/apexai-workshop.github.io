@@ -87,8 +87,8 @@ a {
 .desktop-menu {
   display: flex;
   align-items: center;
-  gap: 17px;
-  flex-wrap: wrap;
+  gap: 14px;
+  white-space: nowrap;
 }
 
 .desktop-menu a,
@@ -130,9 +130,14 @@ a {
   background: white;
 }
 
-.mobile-menu.open {
-  display: grid;
-  gap: 12px;
+@media (max-width: 66rem) {
+  .desktop-menu { display: none; }
+  .menu-button { display: block; }
+
+  .mobile-menu.open {
+    display: grid;
+    gap: 12px;
+  }
 }
 
 /* Hero */
@@ -469,10 +474,15 @@ p { margin: 0 0 15px; }
 
 
 /* Organizers — RAISE-Arch-style hover biographies */
-#organizers .people-grid.organizers {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 15px;
+.people-grid.organizers {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .people-grid.organizers {
+    grid-template-columns: 1fr;
+  }
 }
 
 .organizer-profile {
@@ -605,9 +615,6 @@ footer {
 }
 
 @media (max-width: 920px) {
-  .desktop-menu { display: none; }
-  .menu-button { display: block; }
-
   .hero-grid,
   .dates-submission-grid {
     grid-template-columns: 1fr;
