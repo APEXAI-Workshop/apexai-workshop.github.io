@@ -395,26 +395,63 @@ p { margin: 0 0 15px; }
 }
 
 /* Program / people */
-.program-grid {
-  display: grid;
-  gap: 14px;
+.program-table {
+  width: 100%;
+  border-spacing: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
 }
 
-.program-card,
+.program-table :is(th, td) {
+  padding: 14px 18px;
+}
+
+.program-table thead {
+  background: var(--green-800);
+  color: white;
+}
+
+.program-table tbody :is(th, td) {
+  border-top: 1px solid var(--line);
+}
+
+.program-table th {
+  white-space: nowrap;
+}
+
+.program-table .invited {
+  background: var(--green-100);
+  color: var(--green-900);
+  font-weight: 700;
+}
+
+.program-table .break {
+  background: #f3f4f4;
+}
+
+.program-note {
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+@media (max-width: 620px) {
+  .program-table :is(th, td) {
+    padding: 10px 5px;
+    font-size: .85rem;
+    overflow-wrap: anywhere;
+  }
+}
+
 .person-card,
 .tbd-card {
   border: 1px solid var(--line);
   border-radius: 10px;
   background: white;
-}
-
-.program-card {
-  padding: 18px;
-}
-
-.program-card time {
-  color: var(--green-600);
-  font-weight: 800;
 }
 
 .tbd-card {

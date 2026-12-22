@@ -149,15 +149,13 @@ function renderPage() {
   document.getElementById("submission-guidelines-text").innerHTML =
     websiteData.submissionNote;
 
-  document.getElementById("program-list").innerHTML = websiteData.program.length
-    ? websiteData.program.map(item => `
-        <article class="program-card">
-          <time>${item.time}</time>
-          <h3>${item.title}</h3>
-          <p>${item.detail || ""}</p>
-        </article>
-      `).join("")
-    : createTbdCard("Program coming soon");
+  document.getElementById("program-list").innerHTML = websiteData.program.map(item => `
+    <tr class="${item.type || "technical"}">
+      <th scope="row">${item.time}</th>
+      <td>${item.minutes} min</td>
+      <td>${item.title}</td>
+    </tr>
+  `).join("");
 
   document.getElementById("speakers-list").innerHTML = websiteData.speakers.length
     ? websiteData.speakers.map(createPersonCard).join("")

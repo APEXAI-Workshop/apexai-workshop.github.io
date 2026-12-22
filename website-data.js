@@ -81,7 +81,14 @@ const websiteData = {
     { label: "Workshop date", value: "January 19, 2027" }
   ],
 
-  program: [],
+  program: [
+    { time: "10:00–10:30", minutes: 30, title: "Opening Keynote", type: "invited" },
+    { time: "10:30–11:00", minutes: 30, title: "Technical Session I — 2 presentations" },
+    { time: "11:00–11:30", minutes: 30, title: "Coffee Break", type: "break" },
+    { time: "11:30–11:50", minutes: 20, title: "Invited Talk", type: "invited" },
+    { time: "11:50–12:50", minutes: 60, title: "Technical Session II — 4 presentations" },
+    { time: "12:50–13:00", minutes: 10, title: "Lightning Talks — 2 presentations" }
+  ],
   speakers: [],
 
   programCommittee: [
