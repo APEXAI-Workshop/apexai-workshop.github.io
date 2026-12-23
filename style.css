@@ -68,10 +68,26 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 26px;
+  gap: 10px;
+}
+
+.linkedin {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.linkedin:hover,
+.linkedin:focus-visible {
+  background: var(--green-100);
 }
 
 .brand {
+  margin-right: auto;
+  min-width: 0;
   display: inline-flex;
   align-items: center;
   text-decoration: none;
@@ -79,6 +95,7 @@ a {
 
 .brand-logo-image {
   width: 170px;
+  max-width: 100%;
   max-height: 42px;
   object-fit: contain;
   object-position: left center;
@@ -130,7 +147,7 @@ a {
   background: white;
 }
 
-@media (max-width: 66rem) {
+@media (max-width: 70rem) {
   .desktop-menu { display: none; }
   .menu-button { display: block; }
 
