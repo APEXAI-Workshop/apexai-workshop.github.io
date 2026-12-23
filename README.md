@@ -8,7 +8,7 @@ HiPEAC 2027 · Glasgow, UK · 19 January 2027
 
 ## Workshop format
 
-APEX-AI is primarily a curated invited-talk workshop, complemented by a small number of contributed presentations selected through an open call for one-page abstract submissions. Abstracts are non-archival and no formal proceedings are planned. No submission is required to attend.
+APEX-AI is primarily a curated invited-talk workshop, complemented by a small number of contributed presentations selected through an open call for one-page abstract submissions. Abstracts are non-archival and no formal proceedings are planned. All APEX-AI attendees and presenters, including invited speakers, must register for the HiPEAC 2027 conference.
 
 ## Website
 

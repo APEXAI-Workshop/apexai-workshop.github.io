@@ -42,7 +42,8 @@ const websiteData = {
 
   cfpParagraphs: [
     "APEX-AI is a curated technical workshop with <strong>invited talks from academia and industry</strong>, complemented by a small number of contributed presentations selected from an open call for one-page abstracts.",
-    "<strong>One-page abstract submissions</strong> covered new research, work in progress, preliminary results, experience reports, emerging challenges, or technical perspectives related to approximate and efficient AI systems. Abstracts are considered for presentation only and are non-archival. <strong>No submission is required to attend</strong>; participants should register for HiPEAC 2027."
+    "<strong>One-page abstract submissions</strong> covered new research, work in progress, preliminary results, experience reports, emerging challenges, or technical perspectives related to approximate and efficient AI systems. Abstracts are considered for presentation only and are non-archival.",
+    `<strong>All APEX-AI attendees and presenters, including invited speakers, must <a href="https://www.hipeac.net/events/6822/registration/">register for the HiPEAC 2027 conference</a>.</strong>`
   ],
 
   submissionNote: `
@@ -53,7 +54,7 @@ const websiteData = {
       <li><strong>Publication:</strong> no formal proceedings are planned; abstract submissions are non-archival.</li>
       <li><strong>Presentation:</strong> selected contributors will give a 15-20 minute technical presentation followed by discussion.</li>
       <li><strong>Selection:</strong> abstracts will be selected based on relevance to the workshop, technical interest, expected discussion value, and overall program balance.</li>
-      <li><strong>Attendance:</strong> at least one presenter must register for HiPEAC 2027 and attend the workshop.</li>
+      <li><strong>Attendance:</strong> At least one presenter per accepted abstract must attend the workshop. All attendees and presenters must register for the HiPEAC 2027 conference.</li>
     </ul>
   `,
 
